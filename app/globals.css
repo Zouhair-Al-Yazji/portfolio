@@ -1,6 +1,8 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
+@plugin "@tailwindcss/typography";
+
 
 @custom-variant dark (&:is(.dark *));
 
@@ -126,5 +128,20 @@
   }
   html {
     @apply font-sans;
+  }
+  .title {
+    @apply font-heading text-3xl font-bold underline decoration-border/75 decoration-2 -underline-offset-8;
+  }
+  .prose pre {
+    @apply overflow-x-auto rounded-lg bg-accent px-5 py-4 text-sm;
+  }
+  .prose code {
+    @apply rounded-lg px-1 py-0.5;
+  }
+  .prose pre code {
+    @apply p-0 leading-7;
+  }
+  .prose code span {
+    @apply font-medium;
   }
 }
