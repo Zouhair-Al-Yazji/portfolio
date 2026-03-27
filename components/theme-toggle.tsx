@@ -9,13 +9,13 @@ export default function ThemeToggle() {
 
   return (
     <Button
-      size='sm'
+      size='icon-lg'
       variant='ghost'
       onClick={() => setTheme(resolvedTheme === 'dark' ? 'light' : 'dark')}
       aria-label='Toggle theme'
     >
-      <SunIcon className='hidden size-4 text-orange-300 dark:block' />
-      <MoonIcon className='block size-4 text-sky-950 dark:hidden' />
+      <SunIcon className='hidden size-5 text-orange-300 dark:block' />
+      <MoonIcon className='block size-5 text-sky-950 dark:hidden' />
     </Button>
   );
 }

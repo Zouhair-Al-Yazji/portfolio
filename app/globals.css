@@ -83,6 +83,16 @@
   --sidebar-accent-foreground: oklch(0.216 0.006 56.043);
   --sidebar-border: oklch(0.923 0.003 48.717);
   --sidebar-ring: oklch(0.709 0.01 56.259);
+
+  --sh-identifier: #354150;  
+  --sh-keyword: #f47067;  
+  --sh-string: #00a99a;  
+  --sh-class: #8d85ff;  
+  --sh-property: #4e8fdf;
+  --sh-entity: #6eafad;  
+  --sh-jsxliterals: #bf7db6;  
+  --sh-sign: #8996a3;  
+  --sh-comment: #a19595;  
 }
 
 .dark {
@@ -117,6 +127,11 @@
   --sidebar-accent-foreground: oklch(0.985 0.001 106.423);
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.553 0.013 58.071);
+
+  --sh-identifier: white;  
+  --sh-keyword: #f47067;  
+  --sh-class: #4c97f8;  
+  --sh-string: #0fa295;  
 }
 
 @layer base {
@@ -130,8 +145,11 @@
     @apply font-sans;
   }
   .title {
-    @apply font-heading text-3xl font-bold underline decoration-border/75 decoration-2 -underline-offset-8;
+    @apply font-heading text-3xl font-bold underline decoration-border/75 decoration-2;
   }
+}
+
+@layer components {
   .prose pre {
     @apply overflow-x-auto rounded-lg bg-accent px-5 py-4 text-sm;
   }
