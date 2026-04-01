@@ -8,6 +8,7 @@ export default async function RecentProjects() {
   return (
     <section className='mb-24'>
       <h2 className='mb-6 text-3xl font-bold'>Recent projects</h2>
+
       <Projects projects={projects} />
 
       <Link

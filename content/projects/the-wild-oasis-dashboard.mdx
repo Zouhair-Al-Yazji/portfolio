@@ -1,0 +1,166 @@
+---
+title: The Wild Oasis Dashboard
+summary: A modern internal dashboard for managing a luxury cabin hotel
+image: /images/projects/the-wild-oasis-dashboard.webp
+author: 'Zouhair Elyazji'
+publishedAt: '2026-03-27'
+---
+
+## 🚀 Live Demo
+
+<p align="center">
+  <a href="https://the-wild-oasis-dashboard-zouhair.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/🚀 Live Demo-Visit App-black?style=for-the-badge" />
+  </a>
+</p>
+
+---
+
+## 📖 Overview
+
+**The Wild Oasis Dashboard** is a full-featured internal management system designed for a boutique hotel offering luxury wooden cabins.
+
+It enables staff to efficiently manage:
+- bookings
+- guests
+- cabin inventory
+- hotel settings
+
+The focus of this project is **performance, usability, and clean UI/UX design**.
+
+---
+
+## ✨ Key Features
+
+### 🔐 Authentication
+- Secure login system for employees
+- Controlled account creation (internal only)
+
+### 👤 User Profile
+- Update avatar, name, and password
+- Personalized user settings
+
+### 🏡 Cabin Management
+- Create, edit, and delete cabins
+- Upload cabin images
+- Set pricing, capacity, and discounts
+
+### 📅 Booking System
+- Manage reservations and guest details
+- Track payment status
+- Add optional services (e.g., breakfast)
+
+### 📊 Dashboard Analytics
+- Daily check-ins & check-outs
+- Occupancy rate insights
+- Revenue and stay duration charts
+
+### ⚙️ Application Settings
+- Configure pricing rules
+- Set booking constraints (min/max nights)
+- Define guest limits
+
+---
+
+## 🧠 Highlights
+
+- ⚡ Optimized data fetching with **React Query**
+- 🧩 Scalable architecture using reusable components
+- 🎯 Form handling with **React Hook Form**
+- 🎨 Clean UI built with **Tailwind CSS**
+- 🔐 Backend powered by **Supabase (Auth + DB + Storage)**
+
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+- React 19
+- React Router
+- React Query
+- React Hook Form
+
+### Styling
+- Tailwind CSS
+
+### Backend (BaaS)
+- Supabase (PostgreSQL, Authentication, Storage)
+
+### Visualization
+- Recharts
+
+### Deployment
+- Vercel
+
+---
+
+## 🧱 Project Architecture
+
+```txt
+src/
+ ├── features/        # Domain-based modules (bookings, cabins, etc.)
+ ├── ui/              # Reusable UI components
+ ├── services/        # API & Supabase logic
+ ├── hooks/           # Custom hooks
+ ├── context/         # Global state
+ └── pages/           # Route-level components
+```
+
+---
+
+## 💻 Getting Started
+
+### Requirements
+
+- Node.js (v18+)
+- npm or yarn
+- Supabase account
+
+---
+
+### Installation
+
+```bash
+git clone https://github.com/Zouhair-Al-Yazji/the-wild-oasis-ts.git
+cd the-wild-oasis-ts
+npm install
+```
+
+---
+
+### 🔑 Environment Variables
+
+Create a `.env` file in the root:
+
+```env
+VITE_SUPABASE_URL=your_url
+VITE_SUPABASE_KEY=your_key
+```
+
+---
+
+### ▶️ Run the App
+
+```bash
+npm run dev
+```
+
+---
+
+## 🚀 Usage
+
+1. Log in with your credentials
+2. Manage cabins and bookings
+3. Monitor hotel performance from the dashboard
+4. Customize settings as needed
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the project
+2. Create a feature branch
+3. Commit your changes
+4. Open a pull request

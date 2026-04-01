@@ -38,7 +38,7 @@ export default async function Project({
           <span>Back to projects</span>
         </Link>
         {image && (
-          <div className='relative mb-6 h-96 w-full overflow-hidden rounded-lg'>
+          <div className='relative mb-6 h-96 w-full overflow-hidden rounded-lg shadow-lg'>
             <Image
               src={image}
               alt={title || ''}

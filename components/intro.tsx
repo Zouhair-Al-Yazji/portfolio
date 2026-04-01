@@ -1,5 +1,7 @@
 import Image from 'next/image';
 import authorImage from '@/public/images/authors/Zouhair Elyazji.jpg';
+import { Button } from './ui/button';
+import Link from 'next/link';
 
 export default function Intro() {
   return (
@@ -7,10 +9,16 @@ export default function Intro() {
       <div className='mt-2 flex-1 md:mt-0'>
         <h1 className='title no-underline'>Hey, I&#39;m Zouhair.</h1>
         <p className='text-muted-foreground mt-3 font-light'>
-          I&#39;am a software engineer based in Gaza, Palestine. I&#39;am
-          passionate about learning new technologies and sharing knowledge with
-          others.
+          I&#39;m a Frontend Developer crafting fast, modern, and user-focused
+          web applications I build scalable interfaces using React, Next.js, and
+          TypeScript — with a focus on performance and clean architecture.
         </p>
+
+        <div className='mt-4'>
+          <Link href='/projects'>
+            <Button>View projects</Button>
+          </Link>
+        </div>
       </div>
 
       <div className='relative'>
